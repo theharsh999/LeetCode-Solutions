@@ -29,14 +29,8 @@ class Solution {
         total -= (mid / lcmAB + mid / lcmBC + mid / lcmAC);
 
         // adding common multiple
-        long gcdABC = gcd(lcmAB, c);
-        long x = lcmAB / gcdABC;
-
-        if (x <= mid / c) {
-            long lcmABC = x * c;
-            total += mid / lcmABC;
-        }
-
+        long lcmABC = lcm(lcmAB, c);
+        total += mid / lcmABC;
         return total;
     }
 
