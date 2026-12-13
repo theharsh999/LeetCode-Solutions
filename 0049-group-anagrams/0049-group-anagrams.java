@@ -3,15 +3,16 @@ class Solution {
         HashMap<String, List<String>> map = new HashMap<>();
 
         for (int i = 0; i < strs.length; i++) {
-            int freq[] = new int[26];
-            for (int j = 0; j < strs[i].length(); j++) {
-                freq[strs[i].charAt(j) - 'a']++;
-            }
-            String key = Arrays.toString(freq);
-            map.computeIfAbsent(key, k -> new ArrayList<>()).add(strs[i]);
-        }
+            char[] c = strs[i].toCharArray();
+            Arrays.sort(c);
+            String key = new String(c);
 
-        List<List<String>> result = new ArrayList<>(map.values());
-        return result;
+            if (!map.containsKey(key)) {
+                map.put(key, new ArrayList<>());
+            }
+            map.get(key).add(strs[i]);
+
+        }
+        return new ArrayList<>(map.values());
     }
 }
