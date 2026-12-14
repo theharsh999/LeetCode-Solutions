@@ -1,16 +1,50 @@
 class Solution {
     public String replaceWords(List<String> dictionary, String sentence) {
         String words[] = sentence.split(" ");
-        dictionary.sort((a, b) -> a.length() - b.length());
+        for (int i = 0; i < dictionary.size(); i++) {
+            insert(dictionary.get(i));
+        }
+        replace(words);
+        return String.join(" ", words);
+    }
 
-        for (int i = 0; i < words.length; i++) {
-            for (int j = 0; j < dictionary.size(); j++) {
-                if (words[i].startsWith(dictionary.get(j))) {
-                    words[i] = dictionary.get(j);
-                    break;
-                }
+    class Node {
+        Node children[] = new Node[26];
+        boolean eow = false;
+    }
+
+    public Node root = new Node();
+
+    void insert(String word) {
+        Node curr = root;
+        for (int i = 0; i < word.length(); i++) {
+            int idx = word.charAt(i) - 'a';
+            if (curr.children[idx] == null) {
+                curr.children[idx] = new Node();
+            }
+            curr = curr.children[idx];
+        }
+        curr.eow = true;
+    }
+
+    String search(String word) {
+        Node curr = root;
+        for (int i = 0; i < word.length(); i++) {
+            int idx = word.charAt(i) - 'a';
+            if (curr.children[idx] == null) {
+                return word;
+            }
+            curr = curr.children[idx];
+            if (curr.eow) {
+                return word.substring(0, i + 1);
             }
         }
-        return String.join(" ", words);
+        return word;
+    }
+
+    void replace(String words[]) {
+        for (int i = 0; i < words.length; i++) {
+            words[i] = search(words[i]);
+        }
     }
 }
