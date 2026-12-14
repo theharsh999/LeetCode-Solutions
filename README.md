@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0506-relative-ranks](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0506-relative-ranks/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [0648-replace-words](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0648-replace-words/) | Medium |
 | [0654-maximum-binary-tree](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0654-maximum-binary-tree/) | Medium |
 | [0706-design-hashmap](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0706-design-hashmap/) | Easy |
 | [0720-longest-word-in-dictionary](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0720-longest-word-in-dictionary/) | Medium |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0500-keyboard-row](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0500-keyboard-row/) | Easy |
 | [0557-reverse-words-in-a-string-iii](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
+| [0648-replace-words](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0648-replace-words/) | Medium |
 | [0720-longest-word-in-dictionary](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0720-longest-word-in-dictionary/) | Medium |
 | [0763-partition-labels](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0763-partition-labels/) | Medium |
 | [0811-subdomain-visit-count](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0811-subdomain-visit-count/) | Medium |
@@ -282,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0500-keyboard-row](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0500-keyboard-row/) | Easy |
 | [0508-most-frequent-subtree-sum](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0508-most-frequent-subtree-sum/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0648-replace-words](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0648-replace-words/) | Medium |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0706-design-hashmap](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0706-design-hashmap/) | Easy |
 | [0720-longest-word-in-dictionary](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0720-longest-word-in-dictionary/) | Medium |
@@ -967,5 +970,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
+| [0648-replace-words](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0648-replace-words/) | Medium |
 | [0720-longest-word-in-dictionary](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0720-longest-word-in-dictionary/) | Medium |
 <!---LeetCode Topics End-->
