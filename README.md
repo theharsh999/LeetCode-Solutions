@@ -732,6 +732,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0257-binary-tree-paths](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0257-binary-tree-paths/) | Easy |
+| [0386-lexicographical-numbers](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0386-lexicographical-numbers/) | Medium |
 | [0508-most-frequent-subtree-sum](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0508-most-frequent-subtree-sum/) | Medium |
 | [0538-convert-bst-to-greater-tree](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0538-convert-bst-to-greater-tree/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
@@ -973,6 +974,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
+| [0386-lexicographical-numbers](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0386-lexicographical-numbers/) | Medium |
 | [0648-replace-words](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0648-replace-words/) | Medium |
 | [0720-longest-word-in-dictionary](https://github.com/theharsh999/LeetCode-Solutions/tree/main/0720-longest-word-in-dictionary/) | Medium |
 <!---LeetCode Topics End-->
