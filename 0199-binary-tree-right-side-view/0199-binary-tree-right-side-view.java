@@ -24,16 +24,12 @@ class Solution {
         if(root == null){
             return;
         }
-
         if(level == ans.size()){
             ans.add(root.val);
         }
-
         // Right
         dfs(root.right, level+1, ans);
-
         // Left
         dfs(root.left, level+1, ans);
-
     }
 }
