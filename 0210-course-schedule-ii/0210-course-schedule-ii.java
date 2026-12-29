@@ -1,46 +1,35 @@
 class Solution {
     public int[] findOrder(int numCourses, int[][] prerequisites) {
-        int order[] = new int[numCourses];
+        List<List<Integer>> adj = new ArrayList<>();
+        for (int i = 0; i < numCourses; i++){
+            adj.add(new ArrayList<>());
+        }
         int indeg[] = new int[numCourses];
-        int idx = topSort(prerequisites, order, indeg);
-        if (idx != numCourses) {
-            return new int[0];
-        } else {
-            return order;
-        }
-    }
+        int order[] = new int[numCourses];
 
-    public void calcInDeg(int[][] prerequisites, int[] indeg) {
-        for (int i = 0; i < prerequisites.length; i++) {
-            indeg[prerequisites[i][0]]++;
+        for(int p[]: prerequisites){
+            adj.get(p[1]).add(p[0]);
+            indeg[p[0]]++;
         }
-    }
 
-    public int topSort(int[][] prerequisites, int order[], int indeg[]) {
-        calcInDeg(prerequisites, indeg);
         Queue<Integer> q = new ArrayDeque<>();
-
-        for (int i = 0; i < indeg.length; i++) {
-            if (indeg[i] == 0) {
+        for(int i=0; i<indeg.length; i++){
+            if(indeg[i] == 0){
                 q.add(i);
             }
         }
 
         int idx = 0;
-        while (!q.isEmpty()) {
+        while(!q.isEmpty()){
             int curr = q.remove();
             order[idx++] = curr;
 
-            for (int i = 0; i < prerequisites.length; i++) {
-                if (prerequisites[i][1] == curr) {
-                    indeg[prerequisites[i][0]]--;
-                    if (indeg[prerequisites[i][0]] == 0) {
-                        q.add(prerequisites[i][0]);
-                    }
+            for(int next: adj.get(curr)){
+                if(--indeg[next] == 0){
+                    q.add(next);
                 }
-
             }
         }
-        return idx;
+        return (idx != numCourses) ? new int[0] : order;
     }
 }
